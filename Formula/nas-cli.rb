@@ -17,14 +17,14 @@ class NasCli < Formula
 
   def install
     if Hardware::CPU.intel?
-      bin.install "nas-cli-darwin-amd64" => "nas-cli"
+      bin.install "nas-cli-darwin-amd64" => "nas"
     end
     if Hardware::CPU.arm?
-      bin.install "nas-cli-darwin-arm64" => "nas-cli"
+      bin.install "nas-cli-darwin-arm64" => "nas"
     end
   end
 
   test do
-    system "#{bin}/nas-cli version"
+    system "#{bin}/nas version"
   end
 end
