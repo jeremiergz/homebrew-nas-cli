@@ -1,5 +1,5 @@
 class NasCli < Formula
-  version "v26.12.8"
+  version "v26.12.9"
   desc "CLI application for managing my NAS."
   homepage "https://github.com/jeremiergz/nas-cli"
   head "https://github.com/jeremiergz/nas-cli.git"
@@ -8,11 +8,11 @@ class NasCli < Formula
 
   if Hardware::CPU.intel?
     url "https://github.com/jeremiergz/nas-cli/releases/download/#{version}/nas-cli-darwin-amd64"
-    sha256 "b83a72d2bb3b88492ad3035f877fa9c9c6ba36c452db47f968ec34822ef636e4"
+    sha256 "37296b8b8de8e163179728df4a81b407bce6f29e6c44ed9621ee13adc29a7d2b"
   end
   if Hardware::CPU.arm?
     url "https://github.com/jeremiergz/nas-cli/releases/download/#{version}/nas-cli-darwin-arm64"
-    sha256 "560504c828a554518c70b28188ba199dd30e8f4667d90483ea9be7fcfd994e9a"
+    sha256 "98cd8850db2ba975fc215327faf0c3e3cd0b8afb8684271716c5a9cf670faebe"
   end
 
   def install
